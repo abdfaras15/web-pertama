@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak - Abdul Farras Siddiq | Mahasiswa Ilmu Perpustakaan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <input type="checkbox" id="menu-check">
+  <nav>
+    <a href="index.html" class="logo">Rass</a>
+    <label for="menu-check" class="menu-toggle">☰</label>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="tentang.html">Tentang</a></li>
+      <li><a href="kontak.html" class="active">Kontak</a></li>
+    </ul>
+  </nav>
+
+  <header class="page-header">
+    <h1>Mari <span>Terhubung</span></h1>
+    <p>Terbuka untuk diskusi dan kegiatan literasi</p>
+  </header>
+
+  <section>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <p>Silakan hubungi saya, Abdul Farras Siddiq, melalui media berikut. Saya senang berdiskusi tentang perpustakaan, literasi informasi.</p>
+        <div class="contact-item">
+          <strong>📷 Instagram</strong>
+          <a href="https://instagram.com/username" target="_blank">instagram.com/username</a>
+        </div>
+        <div class="contact-item">
+          <strong>📧 Email</strong>
+          <a href="mailto:email@contoh.com">farassiddiq2005@gmail.com</a>
+        </div>
+        <div class="contact-item">
+          <strong>💬 WhatsApp</strong>
+          <a href="https://wa.me/6282172913601" target="_blank">+62 821-7291-3601</a>
+        </div>
+      </div>
+
+      <form class="form-card" onsubmit="event.preventDefault(); alert('Terima kasih! Pesan Anda telah dicatat (demo).');">
+        <label for="nama">Nama</label>
+        <input type="text" id="nama" placeholder="Nama lengkap Anda" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="email" required>
+
+        <label for="pesan">Pesan</label>
+        <textarea id="pesan" placeholder="Tulis pesan Anda di sini..." required></textarea>
+
+        <button type="submit" class="btn">Kirim Pesan</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Abdul Farras Siddiq. Mahasiswa Ilmu Perpustakaan & informasi Islam.</p>
+  </footer>
+
+</body>
+</html>
